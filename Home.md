@@ -14,4 +14,4 @@ Welcome to the in'side log wiki!
 * > Search / highlighting in content
 * > Multi-platform (Windows, Linux, Mac)
 
-![](https://github.com/pschweitz/insidelog/blob/master/src/tail.png)
+![](https://github.com/pschweitz/insidelog/blob/master/InSideLog.png)
